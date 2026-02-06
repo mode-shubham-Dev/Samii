@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Samii ✨</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container" id="heartsContainer"></div>
+    
+    <!-- Sparkle Effects -->
+    <div class="sparkles-container" id="sparklesContainer"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#featured" class="nav-link">Her</a>
+            <a href="#gallery" class="nav-link">Moments</a>
+            <a href="#letter" class="nav-link">Letter</a>
+            <a href="#surprises" class="nav-link">Surprises</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text reveal-element">
+                <h1 class="hero-title">Samii</h1>
+                <p class="hero-subtitle">You didn't just catch my attention…</p>
+                <p class="hero-subtitle-2">You became my favorite thought, my sweetest distraction,</p>
+                <p class="hero-subtitle-3">and the reason I believe in beautiful coincidences.</p>
+            </div>
+            <div class="hero-buttons reveal-element">
+                <a href="#letter" class="btn btn-primary">Read My Heart</a>
+                <a href="#surprises" class="btn btn-secondary">Discover Surprises</a>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll to explore</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Photo Section -->
+    <section id="featured" class="featured-section">
+        <div class="container">
+            <h2 class="section-title reveal-element">The One Who Changed Everything</h2>
+            <p class="section-subtitle reveal-element">From the moment I saw you, I knew you were different</p>
+            
+            <div class="featured-photo-wrapper reveal-element" data-animate="featured">
+                <div class="featured-photo-frame">
+                    <div class="photo-glow"></div>
+                    <div class="shimmer-effect"></div>
+                    <div class="image-border-glow"></div>
+                    <img src="images/samii3.jpeg" alt="Samii - The most beautiful soul" class="featured-photo">
+                    <div class="photo-overlay">
+                        <p class="photo-quote">"In a world full of trends, you remain timeless"</p>
+                    </div>
+                    <div class="photo-frame-corners">
+                        <span class="corner corner-tl"></span>
+                        <span class="corner corner-tr"></span>
+                        <span class="corner corner-bl"></span>
+                        <span class="corner corner-br"></span>
+                    </div>
+                </div>
+                <p class="featured-caption">A soul as beautiful as the stars</p>
+            </div>
+
+            <div class="featured-text reveal-element">
+                <p class="text-reveal" data-delay="100">There are people who walk into your life and everything just feels... different. Lighter. Brighter. More meaningful.</p>
+                <p class="text-reveal" data-delay="200">You're one of those rare souls who makes ordinary moments feel like cherished memories.</p>
+                <p class="text-reveal" data-delay="300">Your smile could soften the hardest days, and your presence brings a peace I didn't know I was searching for.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title reveal-element">Moments I Treasure</h2>
+            <p class="section-subtitle reveal-element">Every picture tells a story, and yours are my favorites</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-card reveal-element image-card" data-delay="100">
+                    <div class="card-image-wrapper">
+                        <div class="image-overlay-effect"></div>
+                        <div class="image-shine"></div>
+                        <img src="images/sami2.jpeg" alt="Beautiful moment with Samii" class="gallery-image">
+                        <div class="image-hover-overlay">
+                            <span class="hover-text">Grace Personified</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Grace in Simplicity</h3>
+                        <p class="card-text">The way you carry yourself with such natural elegance, it's mesmerizing. You don't even try, yet you outshine everything around you.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card reveal-element image-card" data-delay="200">
+                    <div class="card-image-wrapper">
+                        <div class="image-overlay-effect"></div>
+                        <div class="image-shine"></div>
+                        <img src="images/sami1.jpeg" alt="Samii's beautiful smile" class="gallery-image">
+                        <div class="image-hover-overlay">
+                            <span class="hover-text">Pure Joy</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">A Smile That Heals</h3>
+                        <p class="card-text">Your smile isn't just beautiful—it's powerful. It has this incredible ability to make everything feel okay, even on the toughest days.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card reveal-element image-card" data-delay="300">
+                    <div class="card-image-wrapper">
+                        <div class="image-overlay-effect"></div>
+                        <div class="image-shine"></div>
+                        <img src="images/samii3.jpeg" alt="The beauty of Samii" class="gallery-image">
+                        <div class="image-hover-overlay">
+                            <span class="hover-text">Timeless Beauty</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Beauty Beyond Words</h3>
+                        <p class="card-text">There's a kindness in your eyes, a warmth in your energy. You're the kind of beautiful that comes from within and radiates outward.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Letter Section -->
+    <section id="letter" class="letter-section">
+        <div class="container">
+            <h2 class="section-title reveal-element">A Letter Written From My Heart</h2>
+            
+            <div class="letter-wrapper reveal-element">
+                <div class="letter-card">
+                    <div class="letter-header">
+                        <span class="letter-date">A moment of truth...</span>
+                    </div>
+                    
+                    <div class="letter-content" id="letterContent">
+                        <p class="letter-greeting">Dear Samii,</p>
+                        
+                        <div class="letter-text" id="letterText">
+                            <p>I don't know exactly when it started—maybe it was the first time I noticed your smile, or perhaps it was the way you light up when you talk about things you love. But somewhere along the way, you became someone incredibly special to me.</p>
+
+                            <p>Your beauty isn't just what everyone sees on the surface, though you're absolutely stunning. It's deeper than that. It's in the way you make people feel comfortable, the genuine warmth in your laughter, the strength you carry with such grace.</p>
+
+                            <p>You have this rare quality—you make moments feel lighter, conversations feel meaningful, and ordinary days feel like something worth remembering. Being around you feels like coming home to a place I didn't know I was looking for.</p>
+
+                            <p>I admire how you navigate life with such authenticity. You don't try to be anyone but yourself, and that's refreshing in a world where everyone's pretending. You're real, you're kind, and you're everything I didn't know I was hoping to find.</p>
+
+                            <p>Every time we talk, I find myself smiling for no reason. Every time I think of you, my day gets a little brighter. You've become my favorite notification, my most anticipated conversation, and honestly, the reason I believe good things still happen to people who wait.</p>
+
+                            <p>So I created this little space on the internet, just for you. Because sometimes the heart needs to speak, and mine has been trying to tell you something for a while now...</p>
+
+                            <p>You're extraordinary, Samii. And I really, really like you.</p>
+
+                            <p class="letter-signature">— From someone who sees you, truly sees you, and thinks you're absolutely wonderful</p>
+                        </div>
+
+                        <button class="reveal-letter-btn" id="revealLetterBtn">Click to read</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Surprises Section -->
+    <section id="surprises" class="surprises-section">
+        <div class="container">
+            <h2 class="section-title reveal-element">I Have Something To Tell You...</h2>
+            
+            <!-- Surprise 1: Memory Box -->
+            <div class="surprise-box reveal-element" data-delay="100">
+                <div class="surprise-icon">📦</div>
+                <h3 class="surprise-title">A Box of Thoughts</h3>
+                <button class="surprise-btn" data-surprise="box">Open the Box</button>
+                <div class="surprise-content" id="surpriseBox">
+                    <div class="memory-cards">
+                        <div class="memory-card">
+                            <span class="memory-icon">💭</span>
+                            <p>"I think about you more than I probably should, and I'm not even sorry about it."</p>
+                        </div>
+                        <div class="memory-card">
+                            <span class="memory-icon">✨</span>
+                            <p>"You make ordinary moments feel like something worth celebrating."</p>
+                        </div>
+                        <div class="memory-card">
+                            <span class="memory-icon">🌙</span>
+                            <p>"Even the moon gets jealous of how you light up my darkest nights."</p>
+                        </div>
+                        <div class="memory-card">
+                            <span class="memory-icon">💫</span>
+                            <p>"You're the plot twist I never saw coming, and the best part of my story."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Surprise 2: Reasons Why -->
+            <div class="surprise-box reveal-element" data-delay="200">
+                <div class="surprise-icon">💝</div>
+                <h3 class="surprise-title">Why You're Special</h3>
+                <button class="surprise-btn" data-surprise="reasons">Discover Why</button>
+                <div class="surprise-content" id="surpriseReasons">
+                    <div class="reasons-list">
+                        <div class="reason-item">
+                            <span class="reason-number">01</span>
+                            <p>Your laugh is contagious, and it makes everyone around you happy</p>
+                        </div>
+                        <div class="reason-item">
+                            <span class="reason-number">02</span>
+                            <p>You have this incredible way of making people feel seen and valued</p>
+                        </div>
+                        <div class="reason-item">
+                            <span class="reason-number">03</span>
+                            <p>Your strength and resilience inspire me to be better every day</p>
+                        </div>
+                        <div class="reason-item">
+                            <span class="reason-number">04</span>
+                            <p>You're kind without expecting anything in return—that's rare</p>
+                        </div>
+                        <div class="reason-item">
+                            <span class="reason-number">05</span>
+                            <p>The way you light up talking about your passions is absolutely beautiful</p>
+                        </div>
+                        <div class="reason-item">
+                            <span class="reason-number">06</span>
+                            <p>You make me believe in the magic of genuine connections</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Surprise 3: The Envelope (Main Proposal) -->
+            <div class="surprise-box reveal-element envelope-container" data-delay="300">
+                <div class="surprise-icon">💌</div>
+                <h3 class="surprise-title">My Heart's Question</h3>
+                <p class="envelope-hint">There's something important I need to ask you...</p>
+                
+                <div class="envelope-wrapper" id="envelopeWrapper">
+                    <div class="envelope" id="envelope">
+                        <div class="envelope-flap"></div>
+                        <div class="envelope-body"></div>
+                        <div class="envelope-seal">S</div>
+                    </div>
+                    
+                    <div class="envelope-letter" id="envelopeLetter">
+                        <div class="letter-paper">
+                            <h4>Samii,</h4>
+                            <p>I've been thinking about this for a while, and I realized that life is too short to leave beautiful words unspoken.</p>
+                            <p>So here's my heart on paper:</p>
+                            <div class="question-box">
+                                <p class="main-question">Would you like to go on a date with me?</p>
+                                <p class="sub-question">Let me take you somewhere special, just us, where we can talk, laugh, and make a memory that's entirely ours.</p>
+                            </div>
+                            <p class="letter-ending">I promise to make it worth your time. ✨</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="surprise-btn envelope-btn" id="openEnvelopeBtn">Open My Heart</button>
+            </div>
+
+            <!-- Surprise 4: Playlist -->
+            <div class="surprise-box reveal-element" data-delay="400">
+                <div class="surprise-icon">🎵</div>
+                <h3 class="surprise-title">Songs That Remind Me of You</h3>
+                <button class="surprise-btn" data-surprise="playlist">See the Playlist</button>
+                <div class="surprise-content" id="surprisePlaylist">
+                    <div class="playlist">
+                        <div class="song-item">
+                            <span class="song-icon">🎶</span>
+                            <div class="song-info">
+                                <p class="song-name">Every song about falling for someone</p>
+                                <p class="song-why">Because that's exactly what happened</p>
+                            </div>
+                        </div>
+                        <div class="song-item">
+                            <span class="song-icon">🎶</span>
+                            <div class="song-info">
+                                <p class="song-name">Every melody that makes me smile</p>
+                                <p class="song-why">Just like you do, effortlessly</p>
+                            </div>
+                        </div>
+                        <div class="song-item">
+                            <span class="song-icon">🎶</span>
+                            <div class="song-info">
+                                <p class="song-name">Every lyric about finding someone special</p>
+                                <p class="song-why">Because I found you, and you're more than special</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Section -->
+    <section class="final-section">
+        <div class="container">
+            <div class="final-content reveal-element">
+                <h2 class="final-title">If This Made You Smile...</h2>
+                <p class="final-text">Then my heart is already doing cartwheels. But if you're willing to make it even happier...</p>
+                
+                <div class="final-buttons">
+                    <button class="btn btn-yes" id="btnYes">Yes, I'd love to! 😊</button>
+                    <button class="btn btn-maybe" id="btnTalk">Let's talk about it 💭</button>
+                </div>
+
+                <div class="final-message">
+                    <p>No pressure, no expectations—just a genuine hope that maybe you feel even a fraction of what I do.</p>
+                    <p class="signature">— From someone who truly, genuinely, completely adores you</p>
+                    <p class="signature-name">❤️</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <div class="modal-icon" id="modalIcon">✨</div>
+            <h3 class="modal-title" id="modalTitle"></h3>
+            <p class="modal-text" id="modalText"></p>
+            <button class="modal-close" id="modalClose">Close</button>
+        </div>
+    </div>
+</body>
+</html>
